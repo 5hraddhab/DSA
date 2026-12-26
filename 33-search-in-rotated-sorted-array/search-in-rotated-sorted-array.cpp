@@ -12,7 +12,7 @@ public:
             }
             if (nums[low] <= nums[mid]) {
                 if (target <= nums[mid] && target >= nums[low]) {
-                    return binarysearch(low,mid,nums,target);
+                    return binarysearch(low,mid-1,nums,target);
                 }
                 else
                 {
@@ -22,7 +22,7 @@ public:
             else
             {
                   if (target >= nums[mid] && target <= nums[high]) {
-                    return binarysearch(mid,high,nums,target);
+                    return binarysearch(mid+1,high,nums,target);
                 }
                 else
                 {
